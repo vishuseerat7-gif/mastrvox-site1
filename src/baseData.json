@@ -1,0 +1,1409 @@
+{
+ "services": [
+  {
+   "key": "seo",
+   "name": "SEO",
+   "tag": "Search engine optimisation",
+   "h1": "Rankings built for\nreal, lasting growth.",
+   "lede": "Technical fixes, on-page work, authority building and local visibility, joined into one SEO system that compounds month after month.",
+   "pillars": [
+    {
+     "t": "Technical SEO",
+     "d": "Page speed, Core Web Vitals, crawlability, indexing and site structure fixed at the root."
+    },
+    {
+     "t": "On-page SEO",
+     "d": "Titles, meta tags, headings, content, internal links and schema tuned for relevance."
+    },
+    {
+     "t": "Local SEO",
+     "d": "Google Business Profile, Maps rankings, citations and reviews that bring nearby buyers."
+    },
+    {
+     "t": "AI search and GEO",
+     "d": "Content shaped to be cited by Google AI Overviews and modern answer engines."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Keyword research tools",
+    "PageSpeed Insights",
+    "Tag Manager",
+    "Business Profile"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "A deep look at your site, competitors, market and current search performance."
+    },
+    {
+     "t": "Keyword research",
+     "d": "The highest-value ranking opportunities, chosen by intent and competition."
+    },
+    {
+     "t": "SEO roadmap",
+     "d": "A custom plan for the next six to twelve months, with clear priorities."
+    },
+    {
+     "t": "Execution",
+     "d": "Technical fixes, on-page optimisation, content and site improvements."
+    },
+    {
+     "t": "Link building",
+     "d": "Quality authority links that lift rankings and domain strength."
+    },
+    {
+     "t": "Reporting",
+     "d": "Monthly reports, insights and refinements so growth keeps building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does SEO take to show results?",
+     "a": "Most businesses see meaningful movement in rankings and organic traffic in three to six months. Competitive markets can take six to twelve months."
+    },
+    {
+     "q": "Do you use only white-hat methods?",
+     "a": "Yes. We follow search engine guidelines only. No shortcuts, no spammy links and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I get reports?",
+     "a": "Every month. You get a plain-language report with rankings, traffic, conversions and what we plan to do next."
+    }
+   ]
+  },
+  {
+   "key": "ecommerce",
+   "name": "E-Commerce Marketing",
+   "tag": "Online store growth",
+   "h1": "Grow your store\naround margins, not clicks.",
+   "lede": "Shopify, WooCommerce or custom stores: we plan SEO, paid campaigns and retention together so every order is worth more than it costs.",
+   "pillars": [
+    {
+     "t": "Store SEO",
+     "d": "Category, product and collection pages structured to rank and convert."
+    },
+    {
+     "t": "Shopping and Meta ads",
+     "d": "Catalogue ads, Performance Max and Meta campaigns tied to product margins."
+    },
+    {
+     "t": "Conversion work",
+     "d": "Product page, cart and checkout improvements guided by real behaviour data."
+    },
+    {
+     "t": "Retention",
+     "d": "Email, WhatsApp and loyalty flows that turn first orders into repeat customers."
+    }
+   ],
+   "tools": [
+    "Merchant Center",
+    "Meta Ads Manager",
+    "Analytics 4",
+    "Klaviyo or similar",
+    "Heatmap tools",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Store audit",
+     "d": "Tracking, catalogue, speed, SEO and funnel reviewed end to end."
+    },
+    {
+     "t": "Margin mapping",
+     "d": "We find which products and audiences can carry paid growth."
+    },
+    {
+     "t": "Channel plan",
+     "d": "Search, shopping, social and email planned as one system."
+    },
+    {
+     "t": "Launch campaigns",
+     "d": "Creative, feeds and audiences set up and tested."
+    },
+    {
+     "t": "Optimise",
+     "d": "Budgets move to what earns, weekly."
+    },
+    {
+     "t": "Scale",
+     "d": "New products, markets and channels added once the numbers hold."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which platforms do you support?",
+     "a": "Shopify, WooCommerce, Magento and custom stores. If it takes orders online, we can work with it."
+    },
+    {
+     "q": "Do you manage the ad budget?",
+     "a": "Yes. Ad spend is paid directly to the platforms from your account. We manage the strategy and optimisation."
+    },
+    {
+     "q": "How do you measure success?",
+     "a": "Revenue, return on ad spend, customer acquisition cost and repeat purchase rate, not just clicks."
+    }
+   ]
+  },
+  {
+   "key": "web",
+   "name": "Web Development",
+   "tag": "Digital experiences",
+   "h1": "Websites that load fast\nand turn visitors into leads.",
+   "lede": "Responsive, conversion-focused websites with clear UX, clean code and dependable performance on every device.",
+   "pillars": [
+    {
+     "t": "Design and UX",
+     "d": "Clear layouts, honest navigation and pages built around what your visitor wants to do."
+    },
+    {
+     "t": "Development",
+     "d": "Fast, secure builds on modern stacks, with a CMS your team can actually use."
+    },
+    {
+     "t": "Landing pages",
+     "d": "Focused pages for campaigns, built to test offers and lift conversion."
+    },
+    {
+     "t": "Care and support",
+     "d": "Updates, backups, security and speed monitoring after launch."
+    }
+   ],
+   "tools": [
+    "Figma",
+    "WordPress or custom",
+    "Next.js",
+    "Analytics 4",
+    "PageSpeed Insights",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery",
+     "d": "Goals, audience, sitemap and content mapped before any design."
+    },
+    {
+     "t": "Wireframes",
+     "d": "Page structure agreed on early, so there are no surprises."
+    },
+    {
+     "t": "Design",
+     "d": "Visual design in your brand language, reviewed on desktop and mobile."
+    },
+    {
+     "t": "Build",
+     "d": "Clean development with speed, SEO and accessibility built in."
+    },
+    {
+     "t": "Test and launch",
+     "d": "Cross-device testing, tracking set-up and a calm launch."
+    },
+    {
+     "t": "Support",
+     "d": "Ongoing care, improvements and reporting."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does a website take?",
+     "a": "A focused business site usually takes three to six weeks. Larger sites and stores take longer. You get a clear timeline after discovery."
+    },
+    {
+     "q": "Will I be able to edit it myself?",
+     "a": "Yes. We set up a simple CMS and walk your team through it."
+    },
+    {
+     "q": "Is SEO included?",
+     "a": "Technical SEO foundations are built in: structure, speed, metadata and tracking. Ongoing SEO can be added as a service."
+    }
+   ]
+  },
+  {
+   "key": "graphic",
+   "name": "Graphic Designing",
+   "tag": "Brand-consistent visuals",
+   "h1": "Design that keeps your brand\nlooking like one brand.",
+   "lede": "Identity, social creatives, brochures and marketing collateral, designed so your brand stays consistent everywhere people meet it.",
+   "pillars": [
+    {
+     "t": "Brand identity",
+     "d": "Logo, colour, type and rules that make your brand unmistakable."
+    },
+    {
+     "t": "Social creatives",
+     "d": "Posts, carousels and story templates built for your feed and your calendar."
+    },
+    {
+     "t": "Print and collateral",
+     "d": "Brochures, flyers, packaging and presentations that match your digital look."
+    },
+    {
+     "t": "Ad creatives",
+     "d": "Static and animated ad sets for Meta, Google and YouTube, built to be tested."
+    }
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Illustrator",
+    "Photoshop",
+    "After Effects",
+    "Canva templates",
+    "Brand guideline docs"
+   ],
+   "steps": [
+    {
+     "t": "Brief",
+     "d": "Goals, audience, competitors and references gathered."
+    },
+    {
+     "t": "Direction",
+     "d": "Two or three clear directions, so choices are easy."
+    },
+    {
+     "t": "Design",
+     "d": "The chosen direction developed in full."
+    },
+    {
+     "t": "Feedback",
+     "d": "Structured rounds so changes stay focused."
+    },
+    {
+     "t": "Handover",
+     "d": "Final files in every format you need."
+    },
+    {
+     "t": "Guidelines",
+     "d": "A short guide so anyone can use your brand correctly."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many revisions are included?",
+     "a": "Each project includes structured revision rounds. We agree the number in the proposal."
+    },
+    {
+     "q": "Do I own the final files?",
+     "a": "Yes. Once the project is paid for, you own the final artwork and receive the source files."
+    },
+    {
+     "q": "Can you keep designing for us every month?",
+     "a": "Yes. Many clients use a monthly plan for social, ads and collateral."
+    }
+   ]
+  },
+  {
+   "key": "video",
+   "name": "Video Editing",
+   "tag": "Scroll-stopping stories",
+   "h1": "Edits with sharp pacing\nand a clear point of view.",
+   "lede": "Reels, motion graphics and polished, platform-ready videos with purposeful motion and one consistent brand language.",
+   "pillars": [
+    {
+     "t": "Reel and short editing",
+     "d": "Hook-first cuts with captions, sound and pacing built for each platform."
+    },
+    {
+     "t": "Motion graphics",
+     "d": "Animated titles, explainers and brand elements that keep viewers watching."
+    },
+    {
+     "t": "Ad edits",
+     "d": "Multiple hooks and cuts of the same ad so you can test what works."
+    },
+    {
+     "t": "Long-form",
+     "d": "YouTube videos, podcasts and webinars cut into tight, watchable stories."
+    }
+   ],
+   "tools": [
+    "Premiere Pro",
+    "After Effects",
+    "DaVinci Resolve",
+    "CapCut",
+    "Frame.io",
+    "Audio clean-up tools"
+   ],
+   "steps": [
+    {
+     "t": "Brief",
+     "d": "Goal, audience, platform and references agreed first."
+    },
+    {
+     "t": "Rough cut",
+     "d": "Story and pacing locked before polish."
+    },
+    {
+     "t": "Polish",
+     "d": "Colour, sound, captions and motion added."
+    },
+    {
+     "t": "Review",
+     "d": "Clear feedback rounds on a shared link."
+    },
+    {
+     "t": "Final delivery",
+     "d": "Exports for every platform and aspect ratio."
+    },
+    {
+     "t": "Library",
+     "d": "Templates and assets saved so every next video is faster."
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I need to send you?",
+     "a": "Raw footage, your brand assets and a short brief. If you have references you like, send those too."
+    },
+    {
+     "q": "How fast is turnaround?",
+     "a": "Reels and shorts usually take two to four days. Longer videos take longer. We confirm timelines up front."
+    },
+    {
+     "q": "Can you make multiple versions?",
+     "a": "Yes. We deliver the formats and aspect ratios you need for each platform."
+    }
+   ]
+  },
+  {
+   "key": "ugc",
+   "name": "UGC Videos",
+   "tag": "Content that feels real",
+   "h1": "Creator-style content\nthat earns trust.",
+   "lede": "Authentic videos that look and sound like real customers, giving your paid and organic campaigns stronger creative.",
+   "pillars": [
+    {
+     "t": "Creator sourcing",
+     "d": "We match your product with creators your audience will believe."
+    },
+    {
+     "t": "Scripts and briefs",
+     "d": "Clear hooks and talking points that still leave room for a natural voice."
+    },
+    {
+     "t": "Product demos",
+     "d": "Real people using real products, shot for ads and product pages."
+    },
+    {
+     "t": "Ad-ready cuts",
+     "d": "Edited versions with captions and hooks, ready to test."
+    }
+   ],
+   "tools": [
+    "Creator network",
+    "Briefing docs",
+    "Meta Ads Library",
+    "Frame.io",
+    "CapCut",
+    "Usage rights tracker"
+   ],
+   "steps": [
+    {
+     "t": "Strategy",
+     "d": "Audience, angles and hooks decided first."
+    },
+    {
+     "t": "Casting",
+     "d": "Creators shortlisted and approved by you."
+    },
+    {
+     "t": "Brief and ship",
+     "d": "Products sent, briefs shared, timelines tracked."
+    },
+    {
+     "t": "Review",
+     "d": "Footage checked against the brief."
+    },
+    {
+     "t": "Edit",
+     "d": "Cuts, captions and hooks for each platform."
+    },
+    {
+     "t": "Test and learn",
+     "d": "Which hooks win, then more of those."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I get the rights to the videos?",
+     "a": "Yes. We agree usage rights in advance, including paid usage, so you can run them as ads."
+    },
+    {
+     "q": "Do creators have to be on camera?",
+     "a": "Not always. We can do voiceover, hands-only and product-focused formats too."
+    },
+    {
+     "q": "How many videos do I need?",
+     "a": "We recommend a batch of varied hooks and creators so you can test, rather than a single video."
+    }
+   ]
+  },
+  {
+   "key": "smm",
+   "name": "Social Media Management",
+   "tag": "Always-on presence",
+   "h1": "Turn your channels into\nan active brand community.",
+   "lede": "Thoughtful content, steady publishing, real engagement and clear reporting for every platform your customers use.",
+   "pillars": [
+    {
+     "t": "Strategy and calendar",
+     "d": "Content pillars, formats and a calendar built around your goals."
+    },
+    {
+     "t": "Content creation",
+     "d": "Posts, carousels, reels and stories created in your brand voice."
+    },
+    {
+     "t": "Community management",
+     "d": "Comments, messages and mentions answered quickly and on brand."
+    },
+    {
+     "t": "Reporting",
+     "d": "Monthly insights showing reach, engagement and what to do next."
+    }
+   ],
+   "tools": [
+    "Meta Business Suite",
+    "Buffer or similar",
+    "Canva and Figma",
+    "Analytics dashboards",
+    "Social listening",
+    "Content calendar"
+   ],
+   "steps": [
+    {
+     "t": "Audit",
+     "d": "Your channels, competitors and audience reviewed."
+    },
+    {
+     "t": "Strategy",
+     "d": "Pillars, tone and goals agreed."
+    },
+    {
+     "t": "Calendar",
+     "d": "A month planned ahead, with approvals built in."
+    },
+    {
+     "t": "Create",
+     "d": "Content designed, written and edited."
+    },
+    {
+     "t": "Publish and engage",
+     "d": "Posted on time and answered quickly."
+    },
+    {
+     "t": "Review",
+     "d": "Monthly numbers and next-month changes."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which platforms do you manage?",
+     "a": "Instagram, Facebook, LinkedIn, X and YouTube, based on where your customers actually are."
+    },
+    {
+     "q": "Do I approve content before it goes live?",
+     "a": "Yes. Calendars and posts go through your approval, and we can set the level of control you want."
+    },
+    {
+     "q": "Can you run paid promotion too?",
+     "a": "Yes. Organic and paid work best together, and we can combine them in one plan."
+    }
+   ]
+  },
+  {
+   "key": "performance",
+   "name": "Performance Marketing",
+   "tag": "Measurable acquisition",
+   "h1": "Paid growth you can\ntrace to revenue.",
+   "lede": "Data-led Google and Meta campaigns, constant creative testing and conversion optimisation, built to scale leads and sales.",
+   "pillars": [
+    {
+     "t": "Paid search",
+     "d": "Google Search campaigns built around buying intent and tight keyword control."
+    },
+    {
+     "t": "Paid social",
+     "d": "Meta, YouTube and LinkedIn campaigns with creative built for each placement."
+    },
+    {
+     "t": "Conversion optimisation",
+     "d": "Landing pages and funnels improved with testing, not guesses."
+    },
+    {
+     "t": "Tracking and attribution",
+     "d": "Clean tracking set up first, so every decision rests on real numbers."
+    }
+   ],
+   "tools": [
+    "Google Ads",
+    "Meta Ads Manager",
+    "Analytics 4",
+    "Tag Manager",
+    "Looker Studio",
+    "Call tracking"
+   ],
+   "steps": [
+    {
+     "t": "Goals and tracking",
+     "d": "Targets set and tracking verified before spend."
+    },
+    {
+     "t": "Audience and offer",
+     "d": "Who we reach and what we say to them."
+    },
+    {
+     "t": "Creative",
+     "d": "Ad sets built to be tested."
+    },
+    {
+     "t": "Launch",
+     "d": "Campaigns go live with tight budgets."
+    },
+    {
+     "t": "Optimise",
+     "d": "Weekly moves to what earns."
+    },
+    {
+     "t": "Scale",
+     "d": "Budgets grow as results hold."
+    }
+   ],
+   "faq": [
+    {
+     "q": "What ad budget do I need?",
+     "a": "It depends on your goal and market. In the first call we suggest a realistic starting budget and the results to expect."
+    },
+    {
+     "q": "Who owns the ad accounts?",
+     "a": "You do. Ad accounts and data always stay in your name."
+    },
+    {
+     "q": "How do you report?",
+     "a": "A simple weekly note and a full monthly report with spend, leads or sales, cost per result and next steps."
+    }
+   ]
+  },
+  {
+   "key": "influencer",
+   "name": "Influencer Marketing",
+   "tag": "Creator-led reach",
+   "h1": "Reach people through\ncreators they already trust.",
+   "lede": "Audience research, campaign planning, content coordination and transparent tracking, so creator work delivers real results.",
+   "pillars": [
+    {
+     "t": "Creator research",
+     "d": "Creators shortlisted by audience fit, engagement quality and past results."
+    },
+    {
+     "t": "Campaign planning",
+     "d": "Goals, deliverables, timelines and budgets set before outreach."
+    },
+    {
+     "t": "Content coordination",
+     "d": "Briefs, approvals and posting handled in one place."
+    },
+    {
+     "t": "Tracking and reporting",
+     "d": "Links, codes and dashboards that show what each creator delivered."
+    }
+   ],
+   "tools": [
+    "Creator databases",
+    "Tracking links",
+    "Promo codes",
+    "Contract templates",
+    "Reporting dashboards",
+    "Whitelisting tools"
+   ],
+   "steps": [
+    {
+     "t": "Goals",
+     "d": "What the campaign must achieve, and how we measure it."
+    },
+    {
+     "t": "Research",
+     "d": "Creators and audiences checked for fit."
+    },
+    {
+     "t": "Outreach",
+     "d": "Terms agreed clearly and in writing."
+    },
+    {
+     "t": "Brief",
+     "d": "Clear guidelines and creative freedom in balance."
+    },
+    {
+     "t": "Go live",
+     "d": "Content reviewed, posted and tracked."
+    },
+    {
+     "t": "Report",
+     "d": "Results, learnings and what to repeat."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do you choose creators?",
+     "a": "By audience match, engagement quality, content style and past brand results, not just follower count."
+    },
+    {
+     "q": "Can you reuse the content as ads?",
+     "a": "Yes, when usage rights are agreed up front. We negotiate this in the contract."
+    },
+    {
+     "q": "How do you measure results?",
+     "a": "With tracked links, codes and platform data, tied back to your goal such as sales, leads or reach."
+    }
+   ]
+  },
+  {
+   "key": "local-seo",
+   "name": "Local SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "Local search optimisation",
+   "h1": "Rank in your city and get\nmore local customers.",
+   "lede": "Google Business Profile, Maps rankings, citations and reviews that put you in front of people searching nearby.",
+   "pillars": [
+    {
+     "t": "Business Profile",
+     "d": "Complete, optimised and kept active with posts, photos and services."
+    },
+    {
+     "t": "Local pack rankings",
+     "d": "Map visibility for the searches that bring walk-ins and calls."
+    },
+    {
+     "t": "Citations and listings",
+     "d": "Consistent name, address and phone across directories."
+    },
+    {
+     "t": "Reviews",
+     "d": "A steady flow of genuine reviews and professional replies."
+    }
+   ],
+   "tools": [
+    "Business Profile",
+    "Search Console",
+    "Analytics 4",
+    "Local rank tracking",
+    "Citation tools",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current local seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does local seo take to show results?",
+     "a": "Local results often move within one to three months, depending on competition."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "on-page-seo",
+   "name": "On-Page SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "On-page optimisation",
+   "h1": "Optimise every page to rank\nhigher and convert better.",
+   "lede": "Titles, headings, content, internal links and schema tuned so every important page is relevant and persuasive.",
+   "pillars": [
+    {
+     "t": "Keyword mapping",
+     "d": "One clear target for every page, chosen by intent."
+    },
+    {
+     "t": "Content and headings",
+     "d": "Copy structured for readers and search engines."
+    },
+    {
+     "t": "Internal linking",
+     "d": "Paths that pass authority to the pages that matter."
+    },
+    {
+     "t": "Schema and snippets",
+     "d": "Structured data that earns richer search results."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Keyword research tools",
+    "Crawler",
+    "Schema validator",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current on-page seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does on-page seo take to show results?",
+     "a": "Page-level improvements are often visible in rankings within two to four months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "off-page-seo",
+   "name": "Off-Page SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "Authority building",
+   "h1": "Build authority and trust\nbeyond your own website.",
+   "lede": "Quality links, mentions and digital PR that tell search engines your brand is credible.",
+   "pillars": [
+    {
+     "t": "Link building",
+     "d": "Relevant, editorial links from sites your customers read."
+    },
+    {
+     "t": "Digital PR",
+     "d": "Stories and data that earn genuine coverage."
+    },
+    {
+     "t": "Brand mentions",
+     "d": "Consistent presence across trusted platforms."
+    },
+    {
+     "t": "Link audits",
+     "d": "Weak or risky links found and dealt with."
+    }
+   ],
+   "tools": [
+    "Backlink tools",
+    "Search Console",
+    "Outreach tools",
+    "Analytics 4",
+    "Brand monitoring",
+    "Reporting dashboards"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current off-page seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does off-page seo take to show results?",
+     "a": "Authority builds steadily. Expect meaningful movement in three to six months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "technical-seo",
+   "name": "Technical SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "Technical foundations",
+   "h1": "Fix the technical issues\nholding your site back.",
+   "lede": "Speed, crawlability, indexing and site structure fixed at the root so search engines can read and rank your site.",
+   "pillars": [
+    {
+     "t": "Crawl and indexing",
+     "d": "Make sure the right pages are found and the wrong ones are not."
+    },
+    {
+     "t": "Core Web Vitals",
+     "d": "Speed and stability that users and search engines reward."
+    },
+    {
+     "t": "Site architecture",
+     "d": "Clean structure, URLs and internal paths."
+    },
+    {
+     "t": "Mobile and security",
+     "d": "Mobile usability, HTTPS and clean redirects."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "PageSpeed Insights",
+    "Crawler",
+    "Log analysis",
+    "Tag Manager",
+    "Analytics 4"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current technical seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does technical seo take to show results?",
+     "a": "Fixes can be live in weeks. Ranking impact usually follows over the next few months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "complete-seo",
+   "name": "Complete SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "Full-service SEO",
+   "h1": "One expert team running\nyour entire SEO engine.",
+   "lede": "Technical, on-page, content, authority and local work managed together as a single plan.",
+   "pillars": [
+    {
+     "t": "One roadmap",
+     "d": "Every ranking factor planned together, not in silos."
+    },
+    {
+     "t": "Content engine",
+     "d": "A steady schedule of pages and articles built to rank."
+    },
+    {
+     "t": "Authority and links",
+     "d": "Ongoing outreach that strengthens the whole domain."
+    },
+    {
+     "t": "Reporting",
+     "d": "One clear monthly view of progress and revenue impact."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Keyword research tools",
+    "Crawler",
+    "Backlink tools",
+    "Reporting dashboards"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current complete seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does complete seo take to show results?",
+     "a": "Most programmes show clear movement within three to six months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "shopify-seo",
+   "name": "Shopify SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "Shopify store optimisation",
+   "h1": "More organic sales from\nyour Shopify store.",
+   "lede": "Collections, products, themes and apps tuned for search so your store ranks and converts.",
+   "pillars": [
+    {
+     "t": "Collection and product pages",
+     "d": "Titles, copy and structure that match how shoppers search."
+    },
+    {
+     "t": "Theme and speed",
+     "d": "Lean code and fast pages on a stable theme."
+    },
+    {
+     "t": "Duplicate and URL issues",
+     "d": "Shopify-specific problems found and resolved."
+    },
+    {
+     "t": "Structured data",
+     "d": "Rich results for price, stock and reviews."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Crawler",
+    "PageSpeed Insights",
+    "Review apps",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current shopify seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does shopify seo take to show results?",
+     "a": "Shopify stores often see early gains in two to four months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "wordpress-seo",
+   "name": "WordPress SEO",
+   "parent": "seo",
+   "sub": true,
+   "tag": "WordPress optimisation",
+   "h1": "Better rankings, speed and\nsearch visibility.",
+   "lede": "Plugin setup, theme performance and content structure handled by people who know WordPress properly.",
+   "pillars": [
+    {
+     "t": "Plugin strategy",
+     "d": "Yoast or Rank Math configured to match your plan."
+    },
+    {
+     "t": "Speed and hosting",
+     "d": "Caching, images and code trimmed for faster pages."
+    },
+    {
+     "t": "Content structure",
+     "d": "Categories, tags and internal links in order."
+    },
+    {
+     "t": "Security and upkeep",
+     "d": "Updates and clean-ups that protect rankings."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Yoast or Rank Math",
+    "PageSpeed Insights",
+    "Crawler",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current wordpress seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does wordpress seo take to show results?",
+     "a": "WordPress sites commonly improve within two to four months of fixes going live."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "ecommerce-seo",
+   "name": "E-commerce SEO",
+   "parent": "ecommerce",
+   "sub": true,
+   "tag": "Online store search",
+   "h1": "Grow your online store\nwith e-commerce SEO.",
+   "lede": "Category, product and technical SEO for any platform, aimed at revenue and not just traffic.",
+   "pillars": [
+    {
+     "t": "Category strategy",
+     "d": "The pages that win the highest-value searches."
+    },
+    {
+     "t": "Product page optimisation",
+     "d": "Content and markup that convert browsers into buyers."
+    },
+    {
+     "t": "Platform fixes",
+     "d": "Faceted navigation, duplicates and crawl waste resolved."
+    },
+    {
+     "t": "Revenue tracking",
+     "d": "Organic sales tracked end to end."
+    }
+   ],
+   "tools": [
+    "Search Console",
+    "Analytics 4",
+    "Crawler",
+    "Merchant Center",
+    "Keyword research tools",
+    "Tag Manager"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current e-commerce seo performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does e-commerce seo take to show results?",
+     "a": "Most stores see growth within three to six months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  },
+  {
+   "key": "ecommerce-ppc",
+   "name": "E-commerce PPC",
+   "parent": "ecommerce",
+   "sub": true,
+   "tag": "Paid media for stores",
+   "h1": "Turn ad spend into revenue,\nnot just clicks.",
+   "lede": "Shopping, search, Meta and retargeting campaigns managed around margin and return on ad spend.",
+   "pillars": [
+    {
+     "t": "Shopping and search",
+     "d": "Product-level bidding on the searches that convert."
+    },
+    {
+     "t": "Meta and social ads",
+     "d": "Creative-led prospecting and retargeting."
+    },
+    {
+     "t": "Feed and tracking",
+     "d": "Clean product feeds and accurate conversion data."
+    },
+    {
+     "t": "Margin-led optimisation",
+     "d": "Budgets moved toward profit, not vanity metrics."
+    }
+   ],
+   "tools": [
+    "Google Ads",
+    "Meta Ads Manager",
+    "Merchant Center",
+    "Analytics 4",
+    "Tag Manager",
+    "Reporting dashboards"
+   ],
+   "steps": [
+    {
+     "t": "Discovery and audit",
+     "d": "We review your site, market, competitors and current e-commerce ppc performance."
+    },
+    {
+     "t": "Priorities",
+     "d": "Findings ranked by impact and effort so the right work comes first."
+    },
+    {
+     "t": "Roadmap",
+     "d": "A clear plan with owners, timelines and measurable targets."
+    },
+    {
+     "t": "Execution",
+     "d": "Fixes and new work shipped in tested, reviewable steps."
+    },
+    {
+     "t": "Measurement",
+     "d": "Tracking set up so every change can be tied to an outcome."
+    },
+    {
+     "t": "Reporting and refinement",
+     "d": "Plain-language monthly reports and next steps that keep gains building."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does e-commerce ppc take to show results?",
+     "a": "Early signals appear in weeks. Efficiency improves as campaigns learn over two to three months."
+    },
+    {
+     "q": "Do you follow search engine guidelines?",
+     "a": "Yes. We use only guideline-safe methods. No shortcuts and no tactics that risk a penalty."
+    },
+    {
+     "q": "Will I see what you have done?",
+     "a": "Every month you get a plain-language report on the work completed, results and next steps."
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "key": "ai-search",
+   "cat": "SEO",
+   "title": "How to get your brand cited in AI search answers",
+   "desc": "What still works from classic SEO, what to fix first, and how to show up when people ask AI instead of Google.",
+   "body": [
+    "More people now ask an AI assistant or see an AI summary before they ever click a result. For brands, that changes the goal. It is no longer only about ranking, it is also about being the source that gets mentioned.",
+    "Classic SEO still matters. Clear site structure, fast pages, strong internal links and genuinely useful content are the base that AI systems draw from. If your fundamentals are weak, nothing built on top will hold.",
+    "What to fix first: make sure each important page answers one clear question well. Use plain headings, short direct answers near the top, and supporting detail below. Add structured data where it fits, and keep your business details consistent everywhere they appear.",
+    "Next, build real authority. Original data, expert quotes, case studies and honest comparisons give other sites a reason to mention you. Mentions and links from trusted places make you easier to recommend.",
+    "Finally, measure differently. Track branded search, referral traffic from AI tools, and the questions customers say they asked before contacting you. The aim is to be the answer, not only a link."
+   ]
+  },
+  {
+   "key": "d2c-growth",
+   "cat": "E-COMMERCE",
+   "title": "Growing a D2C store when ad costs keep rising",
+   "desc": "Owned channels, creator content and better offers that protect your margins while you scale.",
+   "body": [
+    "When ad costs climb, buying more traffic is the slowest way to grow. The brands that keep scaling work on what happens before and after the click.",
+    "Start with the offer. Bundles, starter kits and subscriptions raise average order value, which gives you more room to spend on acquisition and still stay profitable.",
+    "Then fix the product page. Clear photos, real reviews, honest delivery information and a simple checkout lift conversion without costing extra media spend.",
+    "Build owned channels early. Email, WhatsApp and SMS bring customers back at almost no cost, and repeat purchases are where margin really lives.",
+    "Finally, feed paid media with better creative. Creator-style videos and real customer content usually beat polished studio ads. Test many hooks, keep the winners and retire the rest quickly."
+   ]
+  },
+  {
+   "key": "creator-marketing",
+   "cat": "INFLUENCER",
+   "title": "Creator marketing that brands can actually measure",
+   "desc": "How to pick the right creators, brief them well and track results beyond likes.",
+   "body": [
+    "Creator marketing works best when it is treated like any other channel: with a goal, a budget and a way to measure results.",
+    "Pick creators by audience fit, not just follower count. Look at the quality of engagement, the comments, and whether their content style matches your product.",
+    "Brief for clarity, not control. Share the goal, the key message and the must-haves, then let the creator speak in their own voice. Natural content outperforms scripted content.",
+    "Track everything. Give each creator a unique link or code, agree reporting up front, and compare results against the goal you set, whether that is sales, sign-ups or reach.",
+    "Plan for reuse. With usage rights agreed in advance, the best creator content can become paid ads, product page content and email creative, which stretches every rupee further."
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "role": "SEO Specialist",
+   "type": "Full time",
+   "loc": "On-site or hybrid"
+  },
+  {
+   "role": "Performance Marketing Executive",
+   "type": "Full time",
+   "loc": "On-site or hybrid"
+  },
+  {
+   "role": "Social Media Manager",
+   "type": "Full time",
+   "loc": "On-site or hybrid"
+  },
+  {
+   "role": "Video Editor",
+   "type": "Full time or freelance",
+   "loc": "Remote or on-site"
+  },
+  {
+   "role": "Graphic Designer",
+   "type": "Full time or freelance",
+   "loc": "Remote or on-site"
+  },
+  {
+   "role": "Web Developer",
+   "type": "Full time",
+   "loc": "On-site or hybrid"
+  }
+ ]
+}
