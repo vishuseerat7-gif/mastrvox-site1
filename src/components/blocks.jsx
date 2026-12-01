@@ -6,9 +6,9 @@ import { Arrow } from './ui.jsx';
 
 const BASE = import.meta.env.BASE_URL + 'media/';
 
-const PV = ['pv-01', 'pv-02', 'pv-03', 'pv-05', 'pv-06', 'pv-10', 'pv-11', 'pv-12', 'pv-14'];
+const PV = ['pv-01', 'pv-02', 'pv-03', 'cg-01', 'cg-02', 'cg-03', 'cg-04'];
 const PP = ['pp-01', 'pp-02', 'pp-03', 'pp-04', 'pp-05', 'pp-06'];
-const PI = ['pi-01', 'pi-02', 'pi-03', 'pi-04', 'pi-05', 'pi-06', 'pi-07', 'pi-08', 'pi-09', 'pi-10', 'pi-12', 'pi-14'];
+const PI = ['st-01', 'st-02', 'st-03', 'st-04', 'st-05', 'st-06', 'st-07', 'st-08', 'st-09', 'st-10', 'st-11', 'st-12'];
 const hash = (s) => { let h = 7; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; };
 const poolFor = (name, video, ratio) => { if (!name) return null; const h = hash(name); return video ? PV[h % PV.length] : (ratio === '4/5' ? PP : PI)[h % (ratio === '4/5' ? PP : PI).length]; };
 
