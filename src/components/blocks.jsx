@@ -6,15 +6,25 @@ import { Arrow } from './ui.jsx';
 
 const BASE = import.meta.env.BASE_URL + 'media/';
 
-/** Media slot. Shows generated art by default. Drop public/media/<name>.jpg or <name>.mp4 and it replaces the art. */
+const PV = ['pv-01', 'pv-02', 'pv-03', 'pv-05', 'pv-06', 'pv-10', 'pv-11', 'pv-12', 'pv-14'];
+const PP = ['pp-01', 'pp-02', 'pp-03', 'pp-04', 'pp-05', 'pp-06'];
+const PI = ['pi-01', 'pi-02', 'pi-03', 'pi-04', 'pi-05', 'pi-06', 'pi-07', 'pi-08', 'pi-09', 'pi-10', 'pi-12', 'pi-14'];
+const hash = (s) => { let h = 7; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; };
+const poolFor = (name, video, ratio) => { if (!name) return null; const h = hash(name); return video ? PV[h % PV.length] : (ratio === '4/5' ? PP : PI)[h % (ratio === '4/5' ? PP : PI).length]; };
+
+/** Media slot. Shows generated art by default. Drop public/media/<name>.jpg or <name>.mp4 and it replaces the art.
+ *  If that exact file is missing, a curated pool clip/photo fills the slot, so no tile stays empty. */
 export function Media({ name, art = 'serp', scene, pa, video = false, ratio = '16/10', className = '', fb, children }) {
-  const [img, setImg] = useState(!!name);
+  const pool = poolFor(name, video, ratio);
+  const [n, setN] = useState(name);
+  const [img, setImg] = useState(!!name && !video);
   const [vid, setVid] = useState(!!name && video);
+  const swap = () => { if (n === name && pool) { setN(pool); setImg(!video); setVid(video); } else { setImg(false); setVid(false); } };
   return (
     <div className={`media ${className}`} style={{ aspectRatio: ratio }}>
       <Poster seed={pa !== undefined ? pa : scene !== undefined ? scene : String(art).length + String(art).charCodeAt(0)} />
-      {img && <img src={`${BASE}${name}.jpg`} alt="" loading="lazy" onError={() => setImg(false)} />}
-      {vid && <video src={`${BASE}${name}.mp4`} autoPlay muted loop playsInline onError={() => setVid(false)} />}
+      {img && <img src={`${BASE}${n}.jpg`} alt="" loading="lazy" onError={swap} />}
+      {vid && <video src={`${BASE}${n}.mp4`} autoPlay muted loop playsInline preload="metadata" onError={swap} />}
       {video && <span className="mplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>}
       {!img && !vid && fb}
       {children}
