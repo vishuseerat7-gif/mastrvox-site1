@@ -1260,8 +1260,8 @@ header .menu .ddi a.dda{color:#c4000f!important;font-weight:700!important;margin
 .fh .fh-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,64px);align-items:center}
 .fh .cht{max-width:none}
 .fh .eyebrow{color:var(--red)!important}
-.fh h1,.phero.chero.fh h1{font-family:'Bricolage Grotesque','Inter',sans-serif!important;font-weight:700!important;font-style:normal!important;text-transform:none!important;letter-spacing:-.035em!important;line-height:1.02!important;font-size:clamp(36px,5vw,76px)!important;color:#1a1a1a!important;max-width:none;transform:none!important}
-.fh h1 .gx,.phero.chero.fh h1 .gx{font-style:normal;transform:none;background:none!important;-webkit-text-fill-color:var(--red);color:var(--red);text-transform:none!important}
+.fh h1,.phero.chero.fh h1{font-family:'Plus Jakarta Sans','Inter',sans-serif!important;font-weight:800!important;font-style:normal!important;text-transform:uppercase!important;letter-spacing:-.03em!important;line-height:1.04!important;font-size:clamp(32px,4.4vw,66px)!important;color:#1a1a1a!important;max-width:none;transform:none!important}
+.fh h1 .gx,.phero.chero.fh h1 .gx{font-style:normal;transform:none;background:none!important;-webkit-text-fill-color:var(--red);color:var(--red);text-transform:uppercase!important}
 .fh p,.phero.chero.fh p{color:#5b4f4b!important;font-size:clamp(16px,1.3vw,19px)}
 .fh .laurel{filter:none}.fh .laurel path{fill:var(--gold-d)}
 .fh .btn.line,.phero.chero.fh .btn.line{color:var(--red)!important;border:1.5px solid var(--red);background:transparent}
@@ -1283,6 +1283,6 @@ header .menu .ddi a.dda{color:#c4000f!important;font-weight:700!important;margin
 .psec.red h2,.psec.red h3,.psec.red .rw h3{color:#1a1a1a!important}.psec.red p{color:#5b4f4b!important}
 .psec.red .gx{background:none!important;-webkit-text-fill-color:var(--red);color:var(--red)}
 /* headings sitewide: one editorial family, sentence case */
-.psec .shead h2,.psec .fhead h2,.pr-l h3,.du h3,h2.x{font-family:'Bricolage Grotesque','Inter',sans-serif!important;text-transform:none!important;font-weight:700!important;letter-spacing:-.03em!important}
+.psec .shead h2,.psec .fhead h2,.pr-l h3,.du h3,h2.x{font-family:'Plus Jakarta Sans','Inter',sans-serif!important;text-transform:uppercase!important;font-weight:800!important;letter-spacing:-.03em!important}
 header:not(.oh) .bar{background:linear-gradient(135deg,#c4000f,#8f0009)!important;backdrop-filter:none!important;box-shadow:0 14px 30px -12px rgba(122,0,10,.55),inset 0 0 0 1px rgba(255,220,140,.35)!important}
 .fh .ls{color:var(--gold-d)}.fh .ls b{color:#1a1a1a}.fh .ls small{color:#7a6a64}
