@@ -162,20 +162,19 @@ export function CollageHero({ eyebrow, title, lede, art = 'serp', name, video = 
   if (lines.length > 1) head = <>{lines.slice(0, -1).map((l, i) => <React.Fragment key={i}>{l}<br /></React.Fragment>)}<Gx>{lines[lines.length - 1]}</Gx></>;
   else { const w = lines[0].split(' '); head = w.length > 2 ? <>{w.slice(0, -2).join(' ')} <Gx>{w.slice(-2).join(' ')}</Gx></> : <Gx>{lines[0]}</Gx>; }
   const seed = pa !== undefined ? pa : String(art).length;
+  const L = ['split', 'flip', 'wide'][[...String(name || '')].reduce((h, c) => h + c.charCodeAt(0), 0) % 3];
   return (
-    <section className="phero chero fh">
-      <span className="hb b1" /><span className="hb b2" /><span className="hgrid" />
-      <div className="fh-m"><HeroVisual name={name} pa={seed} /></div>
-      <div className="wrap">
+    <section className={`phero chero fh fh-${L}`}>
+      <div className="wrap fh-grid">
         <div className="cht">
-          <span className="eyebrow gold">{eyebrow}</span>
+          <span className="eyebrow">{eyebrow}</span>
           <h1>{head}</h1>
           {stats && <LaurelStats items={stats} />}
           <p>{lede}</p>
-          <div className="phc"><Link className="btn gold" to="/contact">Brief us <Arrow /></Link>{ctas && <Link className="btn line" to="/services">See all services</Link>}</div>
+          <div className="phc"><Link className="btn" to="/contact">Brief us <Arrow /></Link>{ctas && <Link className="btn line" to="/services">See all services</Link>}</div>
         </div>
+        <div className="fh-m"><HeroVisual name={name} pa={seed} />{chip && <span className="chm-chip fh-chip"><b>{chip[0]}</b><small>{chip[1]}</small></span>}</div>
       </div>
-      {chip && <span className="chm-chip fh-chip"><b>{chip[0]}</b><small>{chip[1]}</small></span>}
     </section>
   );
 }
