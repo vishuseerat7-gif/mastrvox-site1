@@ -24,7 +24,10 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
     ? <>{lines.slice(0, -1).map((l, i) => <React.Fragment key={i}>{l}<br /></React.Fragment>)}<span className="r">{lines[lines.length - 1]}</span></>
     : (() => { const w = lines[0].split(' '); return w.length > 2 ? <>{w.slice(0, -2).join(' ')} <span className="r">{w.slice(-2).join(' ')}</span></> : <span className="r">{lines[0]}</span>; })();
   return (
-    <section className="x-hero x-reel">
+    <section className="x-hero x-cine">
+      <div className="x-sh">{(() => { const a = name || 'pv-03'; const set = [a, ...['cg-04', 'pv-03', 'pv-02', 'cg-02'].filter((x) => x !== a)].slice(0, 3); return set.map((n, i) => <XM key={i} name={n} className="x-sv" />); })()}</div>
+      <i className="x-grade" /><i className="x-grain" /><i className="x-streak" /><i className="x-lb t" /><i className="x-lb b" />
+      <div className="x-hud"><span className="x-rec">REC</span><span className="x-tc" /><i className="k1" /><i className="k2" /><i className="k3" /><i className="k4" /></div>
       <div className="x-w x-hero-in">
         <div className="x-hero-t">
           {eyebrow && <span className="x-eye">{eyebrow}</span>}
@@ -35,7 +38,6 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
           {children}
         </div>
       </div>
-      <div className="x-reelwrap"><div className="x-track">{(() => { const a = name || 'pv-03'; const set = [a, ...['pv-02', 'cg-04', 'pv-03', 'cg-02', 'pv-02', 'cg-04'].filter((x) => x !== a)].slice(0, 7); return [...set, ...set].map((n, i) => <div key={i} className="x-card"><XM name={n} className="x-cv" /></div>); })()}</div></div>
     </section>
   );
 }
