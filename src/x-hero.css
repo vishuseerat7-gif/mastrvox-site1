@@ -87,3 +87,12 @@
 .x-collage .x-c2{right:0;top:10%;width:34%;height:52%;transform:rotate(9deg);z-index:3}
 .x-collage .x-c3{left:0;bottom:2%;width:32%;height:44%;transform:rotate(-12deg);z-index:3}
 @media (max-width:640px){.x-collage .xm::after{height:6px;top:7px}}
+
+/* tilted gold-bordered divider under hero */
+.x-tick{position:relative;z-index:6;margin:-34px -3% 14px;height:60px;display:flex;align-items:center;overflow:hidden;transform:rotate(-1.7deg);background:linear-gradient(90deg,#8e0009,#c4000f 50%,#8e0009);border-top:4px solid transparent;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#f3d27a,#fff3b8,#d4a84a,#f3d27a) 1;box-shadow:0 18px 34px -14px rgba(90,0,6,.6),0 0 24px -4px rgba(212,168,74,.5)}
+.x-tr{display:flex;white-space:nowrap;animation:xmarq 40s linear infinite}
+.x-tr span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font:800 14px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fbe9a6}
+.x-tr span::after{content:"";width:9px;height:9px;transform:rotate(45deg);background:#d4a84a}
+@keyframes xmarq{to{transform:translateX(-50%)}}
+/* gold edge on the slanted red section */
+.about::after{content:"";position:absolute;left:0;right:0;top:0;height:calc(2.968vw + 5px);background:linear-gradient(90deg,#d4a84a,#fff3b8 50%,#d4a84a);clip-path:polygon(0 2.968vw,100% 0,100% 5px,0 calc(2.968vw + 5px));pointer-events:none}
