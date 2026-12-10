@@ -79,3 +79,11 @@
 .x-collage .x-badge{position:absolute;z-index:4}.x-badge.b1{right:2%;bottom:30%}.x-badge.b2{left:40%;bottom:0;right:auto;background:var(--red);color:#fff}
 @media (max-width:1000px){.x-collage{aspect-ratio:1/1}}
 @media (max-width:640px){.x-big{font-size:clamp(40px,12vw,64px)!important}.x-badge.b2{left:30%}}
+
+/* tilted phone cutouts with gold border */
+.x-collage .xm.x-c1,.x-collage .xm.x-c2,.x-collage .xm.x-c3{border-radius:34px;border:5px solid transparent;background:linear-gradient(#1a0003,#1a0003) padding-box,linear-gradient(135deg,#fbe9a6,#d4a84a 45%,#8a6418 70%,#f3d27a) border-box;box-shadow:0 0 0 1px rgba(212,168,74,.5),0 34px 56px -22px rgba(90,0,6,.65),0 0 34px -6px rgba(212,168,74,.45)}
+.x-collage .xm::after{content:"";position:absolute;top:9px;left:50%;width:30%;max-width:70px;height:9px;transform:translateX(-50%);background:#0b0001;border-radius:9px;z-index:3;box-shadow:0 0 0 2px rgba(212,168,74,.35)}
+.x-collage .x-c1{left:20%;top:2%;width:44%;height:76%;transform:rotate(-7deg);z-index:2}
+.x-collage .x-c2{right:0;top:10%;width:34%;height:52%;transform:rotate(9deg);z-index:3}
+.x-collage .x-c3{left:0;bottom:2%;width:32%;height:44%;transform:rotate(-12deg);z-index:3}
+@media (max-width:640px){.x-collage .xm::after{height:6px;top:7px}}
