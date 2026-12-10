@@ -35,7 +35,7 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
           {children}
         </div>
       </div>
-      <div className="x-hero-m"><XM name={name || 'pv-03'} className="x-hero-bgv" /><XM name={name || 'pv-03'} className="x-hero-v" /></div>
+      <div className="x-hero-m">{(() => { const a = name || 'pv-03'; const extra = ['pv-02', 'cg-04', 'pv-03', 'cg-02'].filter((x) => x !== a); return [a, extra[0], extra[1]]; })().map((n, i) => <XM key={i} name={n} className={`x-col c${i}`} />)}</div>
     </section>
   );
 }

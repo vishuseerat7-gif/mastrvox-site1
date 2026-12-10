@@ -242,3 +242,14 @@
   .x-flame .xm.x-hero-v{height:min(66vh,610px);top:54%;z-index:3}
   .x-flame .xm.x-hero-bgv{z-index:0}
 }
+
+/* ═════ TRUE FULL-SCREEN: three portrait clips as one wide cinematic wall ═════ */
+@media (min-width:1001px){
+  .x-flame .x-hero-m{position:absolute;inset:0;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#d4a84a;z-index:0}
+  .x-flame .xm.x-col{position:relative;inset:auto;transform:none!important;height:100%;width:auto;aspect-ratio:auto;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:hidden;background:#14000a}
+  .x-flame .xm.x-col video{filter:saturate(1.12) contrast(1.06);animation:xkb 26s ease-in-out infinite alternate}
+  .x-flame .xm.x-col:nth-child(2) video{animation-delay:-8s}.x-flame .xm.x-col:nth-child(3) video{animation-delay:-16s}
+  .x-flame .xm.x-col::before,.x-flame .xm.x-col::after{display:none!important}
+  .x-flame::before{background:linear-gradient(96deg,rgba(14,0,8,.96) 0%,rgba(70,0,8,.84) 34%,rgba(110,0,12,.32) 62%,rgba(20,0,8,.3) 100%),linear-gradient(0deg,rgba(10,0,4,.85) 0%,transparent 26%)!important}
+}
+@media (max-width:1000px){.x-flame .xm.x-col:not(:first-child){display:none}.x-flame .xm.x-col{position:absolute;inset:0}}
