@@ -35,7 +35,7 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
           {children}
         </div>
       </div>
-      <div className="x-hero-m"><XM name={name || 'pv-03'} className="x-hero-v" /></div>
+      <div className="x-hero-m"><XM name={name || 'pv-03'} className="x-hero-bgv" /><XM name={name || 'pv-03'} className="x-hero-v" /></div>
     </section>
   );
 }
