@@ -94,5 +94,7 @@
 .x-tr span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font:800 14px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fbe9a6}
 .x-tr span::after{content:"";width:9px;height:9px;transform:rotate(45deg);background:#d4a84a}
 @keyframes xmarq{to{transform:translateX(-50%)}}
-/* gold edge on the slanted red section */
-.about::after{content:"";position:absolute;left:0;right:0;top:0;height:calc(2.968vw + 5px);background:linear-gradient(90deg,#d4a84a,#fff3b8 50%,#d4a84a);clip-path:polygon(0 2.968vw,100% 0,100% 5px,0 calc(2.968vw + 5px));pointer-events:none}
+/* gold edges on all slanted red sections */
+.about::after,.proc2::after,.cta2::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;background:linear-gradient(90deg,#d4a84a,#fff3b8 50%,#d4a84a);--a:2.968vw}
+.about::after,.proc2::after{clip-path:polygon(0 var(--a),100% 0,100% 5px,0 calc(var(--a) + 5px),0 calc(100% - 5px),100% calc(100% - var(--a) - 5px),100% calc(100% - var(--a)),0 100%)}
+.cta2::after{clip-path:polygon(0 var(--a),100% 0,100% 5px,0 calc(var(--a) + 5px))}
