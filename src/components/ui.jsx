@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { XHero } from './XHero.jsx';
 
 export const Arrow = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
@@ -13,22 +14,7 @@ export function usePageTitle(t) {
 }
 
 export function PageHero({ eyebrow, title, lede, ctas = true, children }) {
-  return (
-    <section className="phero">
-      <div className="wrap">
-        <span className="eyebrow gold">{eyebrow}</span>
-        <h1><Lines text={title} /></h1>
-        <p>{lede}</p>
-        {ctas && (
-          <div className="phc">
-            <Link className="btn gold" to="/contact">Book Growth Audit <Arrow /></Link>
-            <Link className="btn line" to="/services">See all services</Link>
-          </div>
-        )}
-        {children}
-      </div>
-    </section>
-  );
+  return <XHero eyebrow={eyebrow} title={title} lede={lede} ctas={ctas}>{children}</XHero>;
 }
 
 export const Sec = ({ variant = '', children }) => (

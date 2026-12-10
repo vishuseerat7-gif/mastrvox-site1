@@ -1,3 +1,4 @@
+import { XHero } from './XHero.jsx';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Media } from './blocks.jsx';
@@ -156,27 +157,8 @@ export function ServiceShowcase({ items, arts }) {
 
 /* hero: full-bleed media right, text left, laurel stats */
 const DEF_STATS = [['120+', 'projects (sample)'], ['48+', 'clients (sample)'], ['3x', 'avg. return (sample)'], ['24', 'industries']];
-export function CollageHero({ eyebrow, title, lede, art = 'serp', name, video = false, chip, pa, ctas = true, stats = DEF_STATS }) {
-  const lines = String(title).split('\n');
-  let head;
-  if (lines.length > 1) head = <>{lines.slice(0, -1).map((l, i) => <React.Fragment key={i}>{l}<br /></React.Fragment>)}<Gx>{lines[lines.length - 1]}</Gx></>;
-  else { const w = lines[0].split(' '); head = w.length > 2 ? <>{w.slice(0, -2).join(' ')} <Gx>{w.slice(-2).join(' ')}</Gx></> : <Gx>{lines[0]}</Gx>; }
-  const seed = pa !== undefined ? pa : String(art).length;
-  const L = ['split', 'flip', 'wide'][[...String(name || '')].reduce((h, c) => h + c.charCodeAt(0), 0) % 3];
-  return (
-    <section className={`phero chero fh fh-${L}`}>
-      <div className="wrap fh-grid">
-        <div className="cht">
-          <span className="eyebrow">{eyebrow}</span>
-          <h1>{head}</h1>
-          {stats && <LaurelStats items={stats} />}
-          <p>{lede}</p>
-          <div className="phc"><Link className="btn" to="/contact">Brief us <Arrow /></Link>{ctas && <Link className="btn line" to="/services">See all services</Link>}</div>
-        </div>
-        <div className="fh-m"><HeroVisual name={name} pa={seed} />{chip && <span className="chm-chip fh-chip"><b>{chip[0]}</b><small>{chip[1]}</small></span>}</div>
-      </div>
-    </section>
-  );
+export function CollageHero({ eyebrow, title, lede, name, chip, ctas = true }) {
+  return <XHero eyebrow={eyebrow} title={title} lede={lede} name={name || 'cg-02'} chip={chip} ctas={ctas} />;
 }
 
 /* big rounded promo panel with checklist + phone wall */
