@@ -24,7 +24,7 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
     ? <>{lines.slice(0, -1).map((l, i) => <React.Fragment key={i}>{l}<br /></React.Fragment>)}<span className="r">{lines[lines.length - 1]}</span></>
     : (() => { const w = lines[0].split(' '); return w.length > 2 ? <>{w.slice(0, -2).join(' ')} <span className="r">{w.slice(-2).join(' ')}</span></> : <span className="r">{lines[0]}</span>; })();
   const variant = !name ? 'index' : ['split', 'band', 'split'][hash(name) % 3];
-  const second = name === 'cg-04' ? 'cg-02' : 'cg-04';
+  const second = 'pv-02';
   return (
     <section className={`x-hero x-hero-${variant}`}>
       <div className="x-w x-hero-in">

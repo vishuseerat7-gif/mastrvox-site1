@@ -108,3 +108,17 @@
 #homepg .stats .st span{color:#5a0006!important;font-weight:700}
 #homepg .stats .st{border-color:rgba(122,0,10,.25)!important}
 #homepg .stats .wrap>*:last-child,#homepg .stats small,#homepg .stats .note{color:#7a0008!important}
+
+/* inner heroes: tilted gold-bordered phone cutouts */
+.x-hero .xm.x-hero-v,.x-hero .xm.x-hero-v2{border:5px solid transparent;background:linear-gradient(#1a0003,#1a0003) padding-box,linear-gradient(135deg,#fbe9a6,#d4a84a 45%,#8a6418 70%,#f3d27a) border-box;box-shadow:0 0 0 1px rgba(212,168,74,.5),0 34px 56px -22px rgba(90,0,6,.6),0 0 30px -6px rgba(212,168,74,.4)}
+.x-hero-split .xm.x-hero-v{inset:2% 4% 2% 22%;border-radius:36px;transform:rotate(5deg)}
+.x-hero-split .xm.x-hero-v2{left:2%;bottom:0;width:30%;border-radius:28px;transform:rotate(-9deg);z-index:3}
+.x-hero-split .xm.x-hero-v::after,.x-hero-split .xm.x-hero-v2::after{content:"";position:absolute;top:9px;left:50%;width:28%;max-width:70px;height:9px;transform:translateX(-50%);background:#0b0001;border-radius:9px;z-index:3;box-shadow:0 0 0 2px rgba(212,168,74,.35)}
+.x-hero-split .x-badge{right:8px;bottom:18px;transform:rotate(-5deg)}
+.x-hero-band .xm.x-hero-v{border-radius:30px}
+@media (max-width:1000px){
+  .x-hero-split .x-hero-m{aspect-ratio:1/1;margin-top:18px}
+  .x-hero-split .xm.x-hero-v{inset:2% 8% 2% 26%}
+  .x-hero-split .xm.x-hero-v2{display:block!important;left:2%;width:34%}
+}
+@media (max-width:640px){.x-hero-split .xm.x-hero-v::after,.x-hero-split .xm.x-hero-v2::after{height:6px;top:7px}}
