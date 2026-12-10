@@ -348,3 +348,4 @@
 @media (max-width:700px){.x-cine{padding-bottom:64px!important}.x-hud{font-size:9px;inset:64px 14px 40px}.x-hud .x-tc{display:none}.x-cine .x-stats>div{padding:8px 12px}.x-cine .x-hero-t::before{width:42px;height:32px}}
 @media (prefers-reduced-motion:reduce){.x-sh .xm.x-sv,.x-sh video,.x-grain,.x-streak,.x-hud *{animation:none!important}.x-sh .xm.x-sv:first-child{opacity:1}}
 .x-cine h1 .r{background:linear-gradient(95deg,#fff8d6 0%,#ffe08a 35%,#ffc94a 65%,#fff1b0 100%) 0 50%/200% 100%!important;filter:drop-shadow(0 4px 18px rgba(60,0,6,.45))!important}
+.x-cine h1 .r{-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;display:inline-block}
