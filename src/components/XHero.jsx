@@ -37,7 +37,7 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
           {ctas && <div className="x-cta"><Link className="x-btn red" to="/contact">Book a growth audit<Arrow /></Link><Link className="x-btn outline" to="/services">See services<Arrow /></Link></div>}
           {children}
         </div>
-        {name && variant !== 'band' && (
+        {name && (
           <div className="x-hero-m">
             <XM name={name} className="x-hero-v">{chip && <span className="x-badge"><b>{chip[0]}</b><small>{chip[1]}</small></span>}</XM>
             {variant === 'split' && <XM name={second} className="x-hero-v2" />}
