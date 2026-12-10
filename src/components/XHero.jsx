@@ -23,27 +23,19 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
   const head = lines.length > 1
     ? <>{lines.slice(0, -1).map((l, i) => <React.Fragment key={i}>{l}<br /></React.Fragment>)}<span className="r">{lines[lines.length - 1]}</span></>
     : (() => { const w = lines[0].split(' '); return w.length > 2 ? <>{w.slice(0, -2).join(' ')} <span className="r">{w.slice(-2).join(' ')}</span></> : <span className="r">{lines[0]}</span>; })();
-  const variant = !name ? 'index' : ['split', 'band', 'split'][hash(name) % 3];
-  const second = 'pv-02';
-  const bg = variant === 'band' ? name : 'cg-02';
   return (
-    <section className={`x-hero x-hero-${variant}`}>
-      <XM name={bg} className="x-bg" /><i className="x-vig" /><i className="x-grain" /><i className="x-sweep" /><i className="x-lb t" /><i className="x-lb b" />
+    <section className="x-hero x-flame">
       <div className="x-w x-hero-in">
         <div className="x-hero-t">
           {eyebrow && <span className="x-eye">{eyebrow}</span>}
           <h1>{head}</h1>
+          {chip && <div className="x-stats one"><div><b>{chip[0]}</b><span>{chip[1]}</span></div></div>}
           {lede && <p className="x-lede">{lede}</p>}
           {ctas && <div className="x-cta"><Link className="x-btn red" to="/contact">Book a growth audit<Arrow /></Link><Link className="x-btn outline" to="/services">See services<Arrow /></Link></div>}
           {children}
         </div>
-        {name && (
-          <div className="x-hero-m">
-            <XM name={name} className="x-hero-v">{chip && <span className="x-badge"><b>{chip[0]}</b><small>{chip[1]}</small></span>}</XM>
-            {variant === 'split' && <XM name={second} className="x-hero-v2" />}
-          </div>
-        )}
       </div>
+      <div className="x-hero-m"><XM name={name || 'pv-03'} className="x-hero-v" /></div>
     </section>
   );
 }
