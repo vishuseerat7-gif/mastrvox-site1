@@ -25,8 +25,10 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
     : (() => { const w = lines[0].split(' '); return w.length > 2 ? <>{w.slice(0, -2).join(' ')} <span className="r">{w.slice(-2).join(' ')}</span></> : <span className="r">{lines[0]}</span>; })();
   const variant = !name ? 'index' : ['split', 'band', 'split'][hash(name) % 3];
   const second = 'pv-02';
+  const bg = variant === 'band' ? name : 'cg-02';
   return (
     <section className={`x-hero x-hero-${variant}`}>
+      <XM name={bg} className="x-bg" /><i className="x-vig" /><i className="x-grain" /><i className="x-sweep" /><i className="x-lb t" /><i className="x-lb b" />
       <div className="x-w x-hero-in">
         <div className="x-hero-t">
           {eyebrow && <span className="x-eye">{eyebrow}</span>}
@@ -35,7 +37,7 @@ export function XHero({ eyebrow, title, lede, name, chip, ctas = true, children 
           {ctas && <div className="x-cta"><Link className="x-btn red" to="/contact">Book a growth audit<Arrow /></Link><Link className="x-btn outline" to="/services">See services<Arrow /></Link></div>}
           {children}
         </div>
-        {name && (
+        {name && variant !== 'band' && (
           <div className="x-hero-m">
             <XM name={name} className="x-hero-v">{chip && <span className="x-badge"><b>{chip[0]}</b><small>{chip[1]}</small></span>}</XM>
             {variant === 'split' && <XM name={second} className="x-hero-v2" />}
