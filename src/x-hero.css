@@ -396,3 +396,15 @@
   .x-vid .x-hero-in{padding-top:20px}
   .x-vid h1,.x-vid .x-big{font-size:clamp(32px,10vw,46px)!important}
 }
+/* ─ phone hero v2: video right under the header, no dead gap, buttons clear of the ticker ─ */
+@media (max-width:700px){
+  .x-cine.x-vid{padding:0 0 64px!important}
+  .x-vid .x-hero-in{padding-top:22px}
+  .x-vid .x-cta{gap:10px}
+}
+@media (max-width:380px){
+  header .hcta,.hcta{padding-left:14px!important;padding-right:14px!important;font-size:11px!important}
+  .x-vid h1,.x-vid .x-big{font-size:30px!important}
+}
+.burger{flex:none!important;min-width:40px}
+@media (max-width:380px){header .bar{gap:8px!important}.burger{min-width:36px;width:36px!important;height:36px!important}}
