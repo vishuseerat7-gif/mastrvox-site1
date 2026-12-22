@@ -382,3 +382,17 @@
 .x-vid .x-cta{margin-top:6px}
 .x-cine.x-vid{padding-bottom:clamp(64px,8vh,100px)!important}
 .x-vid .x-grade{background:linear-gradient(0deg,rgba(150,0,14,.92) 0%,rgba(180,4,20,.7) 16%,rgba(196,0,15,.22) 34%,transparent 50%)!important}
+/* ─ exact 16:9 so the intro is never cropped/zoomed ─ */
+.x-cine.x-vid{min-height:0!important;height:auto!important;aspect-ratio:16/9;max-height:100svh;padding-bottom:clamp(18px,3.2vw,52px)!important}
+.x-vid .x-sh .x-hvid{object-fit:cover}
+.x-vid h1,.x-vid .x-big{font-size:clamp(26px,3.9vw,64px)!important;margin:4px 0 10px}
+.x-vid .x-grade{background:linear-gradient(0deg,rgba(150,0,14,.88) 0%,rgba(180,4,20,.55) 14%,rgba(196,0,15,.12) 30%,transparent 44%)!important}
+.x-vid .x-btn{padding-top:11px;padding-bottom:11px}
+@media (max-width:700px){
+  .x-cine.x-vid{aspect-ratio:auto;max-height:none;margin-top:0!important;padding:78px 0 30px!important;display:block!important;background:linear-gradient(180deg,#8a0010,#c4000f)!important}
+  .x-vid .x-sh{position:relative;inset:auto;width:100%;aspect-ratio:16/9;z-index:0}
+  .x-vid .x-sh .x-hvid{position:absolute;inset:0}
+  .x-vid .x-grade{display:none}
+  .x-vid .x-hero-in{padding-top:20px}
+  .x-vid h1,.x-vid .x-big{font-size:clamp(32px,10vw,46px)!important}
+}
