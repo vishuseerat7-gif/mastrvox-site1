@@ -352,3 +352,9 @@ addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})()
   function sc(){if(!fc)return;var past=scrollY>innerHeight*.8,r=ct.getBoundingClientRect(),inCt=r.top<innerHeight*.6;fc.classList.toggle('show',past&&!inCt)}
   addEventListener('scroll',sc,{passive:true});sc();
 })();
+
+/* hero intro video: pick desktop or mobile file */
+(function(){var v=document.getElementById('xhv');if(!v)return;var m=matchMedia('(max-width:700px)').matches;
+v.poster=m?'./media/hero-intro-m.jpg':'./media/hero-intro.jpg';v.src=m?'./media/hero-intro-m.mp4':'./media/hero-intro.mp4';v.muted=true;
+var go=function(){var q=v.play();if(q&&q.catch)q.catch(function(){})};v.addEventListener('canplay',go,{once:true});go();
+document.addEventListener('visibilitychange',function(){if(!document.hidden)go()});})();
